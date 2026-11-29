@@ -24,7 +24,7 @@ Players, stars and wins are saved **in the browser on each device** (`localStora
 
 ## How the computer plays
 
-Every line of five points is scored by how many stones of one colour it holds. Robi always takes a winning point and blocks a four. Easy picks loosely among good moves and sometimes misses a threat. Medium plays the best-scoring move and creates double threats. Hard also stops the player's double threats and looks four moves ahead (alpha-beta search). Master thinks for about 1.8 seconds a move: it searches for a forced win by continuous fours (VCF), refuses moves that leave the player such a win, and deepens an alpha-beta search with a transposition table until time runs out. In test games it beat Hard every time it won or lost (11 of 11), with 3 draws on 9×9.
+Every line of five points is scored by how many stones of one colour it holds. From Medium up, Robi always takes a winning point and blocks a four. Easy does so about 9 times in 10, picks loosely among good moves and sometimes misses an open three. Medium plays the best-scoring move and creates double threats. Hard also stops the player's double threats and looks four moves ahead (alpha-beta search). Master thinks for about 1.8 seconds a move: it searches for a forced win by continuous fours (VCF), refuses moves that leave the player such a win, and deepens an alpha-beta search with a transposition table until time runs out. In test games it beat Hard every time it won or lost (11 of 11), with 3 draws on 9×9.
 
 ## Publishing
 
